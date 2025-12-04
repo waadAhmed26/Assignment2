@@ -1,0 +1,14 @@
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/bin/Debug/net8.0/ass_1
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/bin/Debug/net8.0/ass_1.deps.json
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/bin/Debug/net8.0/ass_1.runtimeconfig.json
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/bin/Debug/net8.0/ass_1.dll
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/bin/Debug/net8.0/ass_1.pdb
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/obj/Debug/net8.0/ass_1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/obj/Debug/net8.0/ass_1.AssemblyInfoInputs.cache
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/obj/Debug/net8.0/ass_1.AssemblyInfo.cs
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/obj/Debug/net8.0/ass_1.csproj.CoreCompileInputs.cache
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/obj/Debug/net8.0/ass_1.dll
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/obj/Debug/net8.0/refint/ass_1.dll
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/obj/Debug/net8.0/ass_1.pdb
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/obj/Debug/net8.0/ass_1.genruntimeconfig.cache
+/Users/macbookpro/Downloads/route/c#/session_3/assigment/assigment_1/obj/Debug/net8.0/ref/ass_1.dll
